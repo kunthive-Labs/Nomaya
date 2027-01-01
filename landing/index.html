@@ -486,7 +486,7 @@
         </div>
       </div>
       <div class="foot-bottom">
-        <span>Kunthive Labs &copy; 2026</span>
+        <span>Kunthive Labs &copy; <span data-year>2027</span></span>
         <span>Nomaya, compliance you can measure</span>
       </div>
     </div>
@@ -516,5 +516,6 @@
       document.querySelectorAll('.rv').forEach(function (el) { io.observe(el); });
     })();
   </script>
+  <script>document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear()})</script>
 </body>
 </html>
